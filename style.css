@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #e8f0fe;
+    padding: 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.input-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #d1d9e6;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #ffffff;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #5a67d8;
+}
+
+button {
+    padding: 12px 24px;
+    background: #5a67d8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: inherit;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #4c51bf;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#clearAllBtn {
+    background: #e53e3e;
+    padding: 6px 16px;
+    font-size: 14px;
+}
+
+#clearAllBtn:hover {
+    background: #c53030;
+}
+
+#taskCount {
+    color: #4a5568;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #f7fafc;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e2e8f0;
+}
+
+li span {
+    flex: 1;
+    color: #2d3748;
+    font-size: 15px;
+}
+
+.delete-btn {
+    background: #e53e3e;
+    padding: 6px 14px;
+    font-size: 13px;
+    margin-left: 12px;
+}
+
+.delete-btn:hover {
+    background: #c53030;
+}
+
+.empty-message {
+    text-align: center;
+    color: #a0aec0;
+    padding: 30px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    
+    .input-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    button {
+        width: 100%;
+    }
+    
+    .controls {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+    
+    #clearAllBtn {
+        width: auto;
+        min-width: 120px;
+    }
+}
